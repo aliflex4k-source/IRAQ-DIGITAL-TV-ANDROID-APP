@@ -1,6 +1,6 @@
 {
  "version": 1,
- "updatedAt": "2026-11-28T02:40:34Z",
+ "updatedAt": "2026-11-28T18:57:29Z",
  "source": "football-data.org",
  "channels": {
   "bein_sports_1": {
@@ -133,7 +133,7 @@
     "logo": "https://crests.football-data.org/87.png"
    },
    "kickoff": "2026-11-28T13:00:00Z",
-   "status": "TIMED",
+   "status": "FINISHED",
    "channels": [
     "bein_sports_1",
     "bein_sports_2",
@@ -154,7 +154,7 @@
     "logo": "https://crests.football-data.org/112.png"
    },
    "kickoff": "2026-11-28T14:00:00Z",
-   "status": "TIMED",
+   "status": "FINISHED",
    "channels": [
     "bein_sports_1",
     "bein_sports_2",
@@ -175,7 +175,7 @@
     "logo": "https://crests.football-data.org/719.png"
    },
    "kickoff": "2026-11-28T14:30:00Z",
-   "status": "TIMED",
+   "status": "FINISHED",
    "channels": [
     "bein_sports_1",
     "bein_sports_2",
@@ -196,7 +196,7 @@
     "logo": "https://crests.football-data.org/28.png"
    },
    "kickoff": "2026-11-28T14:30:00Z",
-   "status": "TIMED",
+   "status": "FINISHED",
    "channels": [
     "bein_sports_1",
     "bein_sports_2",
@@ -217,7 +217,7 @@
     "logo": "https://crests.football-data.org/6.png"
    },
    "kickoff": "2026-11-28T14:30:00Z",
-   "status": "TIMED",
+   "status": "FINISHED",
    "channels": [
     "bein_sports_1",
     "bein_sports_2",
@@ -238,7 +238,7 @@
     "logo": "https://crests.football-data.org/5.png"
    },
    "kickoff": "2026-11-28T14:30:00Z",
-   "status": "TIMED",
+   "status": "FINISHED",
    "channels": [
     "bein_sports_1",
     "bein_sports_2",
@@ -259,7 +259,7 @@
     "logo": "https://crests.football-data.org/1076.png"
    },
    "kickoff": "2026-11-28T15:00:00Z",
-   "status": "TIMED",
+   "status": "FINISHED",
    "channels": [
     "bein_sports_1",
     "bein_sports_2",
@@ -280,7 +280,7 @@
     "logo": "https://crests.football-data.org/402.png"
    },
    "kickoff": "2026-11-28T15:00:00Z",
-   "status": "TIMED",
+   "status": "FINISHED",
    "channels": [
     "bein_sports_1",
     "bein_sports_2",
@@ -301,7 +301,7 @@
     "logo": "https://crests.football-data.org/325.png"
    },
    "kickoff": "2026-11-28T15:00:00Z",
-   "status": "SCHEDULED",
+   "status": "FINISHED",
    "channels": [
     "bein_sports_1",
     "bein_sports_2",
@@ -322,7 +322,7 @@
     "logo": "https://crests.football-data.org/356.png"
    },
    "kickoff": "2026-11-28T15:00:00Z",
-   "status": "SCHEDULED",
+   "status": "FINISHED",
    "channels": [
     "bein_sports_1",
     "bein_sports_2",
@@ -343,7 +343,7 @@
     "logo": "https://crests.football-data.org/328.png"
    },
    "kickoff": "2026-11-28T15:00:00Z",
-   "status": "SCHEDULED",
+   "status": "FINISHED",
    "channels": [
     "bein_sports_1",
     "bein_sports_2",
@@ -364,7 +364,7 @@
     "logo": "https://crests.football-data.org/60.png"
    },
    "kickoff": "2026-11-28T15:00:00Z",
-   "status": "SCHEDULED",
+   "status": "FINISHED",
    "channels": [
     "bein_sports_1",
     "bein_sports_2",
@@ -385,7 +385,7 @@
     "logo": "https://crests.football-data.org/346.png"
    },
    "kickoff": "2026-11-28T15:00:00Z",
-   "status": "SCHEDULED",
+   "status": "FINISHED",
    "channels": [
     "bein_sports_1",
     "bein_sports_2",
@@ -406,7 +406,7 @@
     "logo": "https://crests.football-data.org/70.png"
    },
    "kickoff": "2026-11-28T15:00:00Z",
-   "status": "SCHEDULED",
+   "status": "FINISHED",
    "channels": [
     "bein_sports_1",
     "bein_sports_2",
@@ -427,7 +427,7 @@
     "logo": "https://crests.football-data.org/387.png"
    },
    "kickoff": "2026-11-28T15:00:00Z",
-   "status": "SCHEDULED",
+   "status": "FINISHED",
    "channels": [
     "bein_sports_1",
     "bein_sports_2",
@@ -448,7 +448,7 @@
     "logo": "https://crests.football-data.org/77.png"
    },
    "kickoff": "2026-11-28T15:15:00Z",
-   "status": "TIMED",
+   "status": "FINISHED",
    "channels": [
     "bein_sports_1",
     "bein_sports_2",
@@ -469,7 +469,7 @@
     "logo": "https://crests.football-data.org/1912.png"
    },
    "kickoff": "2026-11-28T15:30:00Z",
-   "status": "TIMED",
+   "status": "FINISHED",
    "channels": [
     "bein_sports_1",
     "bein_sports_2",
@@ -490,7 +490,7 @@
     "logo": "https://crests.football-data.org/5530.png"
    },
    "kickoff": "2026-11-28T15:30:00Z",
-   "status": "TIMED",
+   "status": "FINISHED",
    "channels": [
     "bein_sports_1",
     "bein_sports_2",
@@ -511,7 +511,7 @@
     "logo": "https://crests.football-data.org/496.png"
    },
    "kickoff": "2026-11-28T15:30:00Z",
-   "status": "TIMED",
+   "status": "FINISHED",
    "channels": [
     "bein_sports_1",
     "bein_sports_2",
@@ -532,7 +532,7 @@
     "logo": "https://crests.football-data.org/546.png"
    },
    "kickoff": "2026-11-28T16:15:00Z",
-   "status": "TIMED",
+   "status": "FINISHED",
    "channels": [
     "bein_sports_1",
     "bein_sports_2",
@@ -553,7 +553,7 @@
     "logo": "https://crests.football-data.org/110.png"
    },
    "kickoff": "2026-11-28T17:00:00Z",
-   "status": "TIMED",
+   "status": "IN_PLAY",
    "channels": [
     "bein_sports_1",
     "bein_sports_2",
@@ -574,7 +574,7 @@
     "logo": "https://crests.football-data.org/58.png"
    },
    "kickoff": "2026-11-28T17:30:00Z",
-   "status": "TIMED",
+   "status": "IN_PLAY",
    "channels": [
     "bein_sports_1",
     "bein_sports_2",
@@ -595,7 +595,7 @@
     "logo": "https://crests.football-data.org/78.png"
    },
    "kickoff": "2026-11-28T17:30:00Z",
-   "status": "TIMED",
+   "status": "IN_PLAY",
    "channels": [
     "bein_sports_1",
     "bein_sports_2",
@@ -616,7 +616,7 @@
     "logo": "https://crests.football-data.org/19.png"
    },
    "kickoff": "2026-11-28T17:30:00Z",
-   "status": "TIMED",
+   "status": "IN_PLAY",
    "channels": [
     "bein_sports_1",
     "bein_sports_2",
@@ -637,7 +637,7 @@
     "logo": "https://crests.football-data.org/718.png"
    },
    "kickoff": "2026-11-28T17:45:00Z",
-   "status": "TIMED",
+   "status": "IN_PLAY",
    "channels": [
     "bein_sports_1",
     "bein_sports_2",
@@ -658,7 +658,7 @@
     "logo": "https://crests.football-data.org/7822.png"
    },
    "kickoff": "2026-11-28T18:00:00Z",
-   "status": "TIMED",
+   "status": "IN_PLAY",
    "channels": [
     "bein_sports_1",
     "bein_sports_2",
