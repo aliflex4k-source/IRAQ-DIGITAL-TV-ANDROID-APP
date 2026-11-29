@@ -1,6 +1,6 @@
 {
  "version": 1,
- "updatedAt": "2026-11-29T00:39:33Z",
+ "updatedAt": "2026-11-29T07:58:07Z",
  "source": "football-data.org",
  "channels": {
   "bein_sports_1": {
@@ -54,7 +54,7 @@
     "logo": "https://crests.football-data.org/1777.png"
    },
    "kickoff": "2026-11-29T00:00:00Z",
-   "status": "IN_PLAY",
+   "status": "FINISHED",
    "channels": []
   },
   {
