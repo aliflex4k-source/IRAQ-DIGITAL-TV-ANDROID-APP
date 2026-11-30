@@ -1,6 +1,6 @@
 {
  "version": 1,
- "updatedAt": "2026-11-29T23:07:56Z",
+ "updatedAt": "2026-11-30T04:14:08Z",
  "source": "football-data.org",
  "channels": {
   "bein_sports_1": {
@@ -54,7 +54,7 @@
     "logo": "https://crests.football-data.org/1767.png"
    },
    "kickoff": "2026-11-29T21:30:00Z",
-   "status": "IN_PLAY",
+   "status": "FINISHED",
    "channels": []
   },
   {
@@ -70,7 +70,7 @@
     "logo": "https://crests.football-data.org/4286.png"
    },
    "kickoff": "2026-11-29T21:30:00Z",
-   "status": "IN_PLAY",
+   "status": "FINISHED",
    "channels": []
   },
   {
@@ -86,7 +86,7 @@
     "logo": "https://crests.football-data.org/1768.png"
    },
    "kickoff": "2026-11-29T21:30:00Z",
-   "status": "IN_PLAY",
+   "status": "FINISHED",
    "channels": []
   },
   {
@@ -102,7 +102,7 @@
     "logo": "https://crests.football-data.org/1780.png"
    },
    "kickoff": "2026-11-29T22:30:00Z",
-   "status": "IN_PLAY",
+   "status": "FINISHED",
    "channels": []
   },
   {
