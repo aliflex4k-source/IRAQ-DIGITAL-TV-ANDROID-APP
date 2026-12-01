@@ -1,6 +1,6 @@
 {
  "version": 1,
- "updatedAt": "2026-11-30T04:14:08Z",
+ "updatedAt": "2026-12-01T06:08:22Z",
  "source": "football-data.org",
  "channels": {
   "bein_sports_1": {
@@ -41,175 +41,6 @@
   }
  },
  "matches": [
-  {
-   "id": "fd_555103",
-   "competition": "Campeonato Brasileiro Série A",
-   "competitionCode": "BSA",
-   "home": {
-    "name": "Corinthians",
-    "logo": "https://crests.football-data.org/1779.png"
-   },
-   "away": {
-    "name": "Grêmio",
-    "logo": "https://crests.football-data.org/1767.png"
-   },
-   "kickoff": "2026-11-29T21:30:00Z",
-   "status": "FINISHED",
-   "channels": []
-  },
-  {
-   "id": "fd_555106",
-   "competition": "Campeonato Brasileiro Série A",
-   "competitionCode": "BSA",
-   "home": {
-    "name": "Internacional",
-    "logo": "https://crests.football-data.org/6684.png"
-   },
-   "away": {
-    "name": "Bragantino",
-    "logo": "https://crests.football-data.org/4286.png"
-   },
-   "kickoff": "2026-11-29T21:30:00Z",
-   "status": "FINISHED",
-   "channels": []
-  },
-  {
-   "id": "fd_555107",
-   "competition": "Campeonato Brasileiro Série A",
-   "competitionCode": "BSA",
-   "home": {
-    "name": "Mirassol",
-    "logo": "https://crests.football-data.org/4364.png"
-   },
-   "away": {
-    "name": "Paranaense",
-    "logo": "https://crests.football-data.org/1768.png"
-   },
-   "kickoff": "2026-11-29T21:30:00Z",
-   "status": "FINISHED",
-   "channels": []
-  },
-  {
-   "id": "fd_555100",
-   "competition": "Campeonato Brasileiro Série A",
-   "competitionCode": "BSA",
-   "home": {
-    "name": "Mineiro",
-    "logo": "https://crests.football-data.org/1766.png"
-   },
-   "away": {
-    "name": "Vasco da Gama",
-    "logo": "https://crests.football-data.org/1780.png"
-   },
-   "kickoff": "2026-11-29T22:30:00Z",
-   "status": "FINISHED",
-   "channels": []
-  },
-  {
-   "id": "fd_558516",
-   "competition": "Serie A",
-   "competitionCode": "SA",
-   "home": {
-    "name": "Lecce",
-    "logo": "https://crests.football-data.org/5890.png"
-   },
-   "away": {
-    "name": "Atalanta",
-    "logo": "https://crests.football-data.org/102.png"
-   },
-   "kickoff": "2026-11-30T17:30:00Z",
-   "status": "TIMED",
-   "channels": [
-    "bein_sports_1",
-    "bein_sports_2",
-    "bein_sports_3",
-    "bein_sports_4"
-   ]
-  },
-  {
-   "id": "fd_558510",
-   "competition": "Serie A",
-   "competitionCode": "SA",
-   "home": {
-    "name": "Cagliari",
-    "logo": "https://crests.football-data.org/104.png"
-   },
-   "away": {
-    "name": "Milan",
-    "logo": "https://crests.football-data.org/98.png"
-   },
-   "kickoff": "2026-11-30T19:45:00Z",
-   "status": "TIMED",
-   "channels": [
-    "bein_sports_1",
-    "bein_sports_2",
-    "bein_sports_3",
-    "bein_sports_4"
-   ]
-  },
-  {
-   "id": "fd_564763",
-   "competition": "Primera Division",
-   "competitionCode": "PD",
-   "home": {
-    "name": "Espanyol",
-    "logo": "https://crests.football-data.org/80.png"
-   },
-   "away": {
-    "name": "Getafe",
-    "logo": "https://crests.football-data.org/82.png"
-   },
-   "kickoff": "2026-11-30T20:00:00Z",
-   "status": "TIMED",
-   "channels": [
-    "bein_sports_1",
-    "bein_sports_2",
-    "bein_sports_3",
-    "bein_sports_4"
-   ]
-  },
-  {
-   "id": "fd_567359",
-   "competition": "Primeira Liga",
-   "competitionCode": "PPL",
-   "home": {
-    "name": "Casa Pia",
-    "logo": "https://crests.football-data.org/6618.png"
-   },
-   "away": {
-    "name": "Braga",
-    "logo": "https://crests.football-data.org/5613.png"
-   },
-   "kickoff": "2026-11-30T20:15:00Z",
-   "status": "TIMED",
-   "channels": [
-    "bein_sports_1",
-    "bein_sports_2",
-    "bein_sports_3",
-    "bein_sports_4"
-   ]
-  },
-  {
-   "id": "fd_567360",
-   "competition": "Primeira Liga",
-   "competitionCode": "PPL",
-   "home": {
-    "name": "SL Benfica",
-    "logo": "https://crests.football-data.org/1903.png"
-   },
-   "away": {
-    "name": "Famalicão",
-    "logo": "https://crests.football-data.org/5531.png"
-   },
-   "kickoff": "2026-11-30T20:15:00Z",
-   "status": "TIMED",
-   "channels": [
-    "bein_sports_1",
-    "bein_sports_2",
-    "bein_sports_3",
-    "bein_sports_4"
-   ]
-  },
   {
    "id": "fd_560668",
    "competition": "Premier League",
@@ -2168,6 +1999,90 @@
     "logo": "https://crests.football-data.org/5527.png"
    },
    "kickoff": "2026-12-06T20:30:00Z",
+   "status": "TIMED",
+   "channels": [
+    "bein_sports_1",
+    "bein_sports_2",
+    "bein_sports_3",
+    "bein_sports_4"
+   ]
+  },
+  {
+   "id": "fd_558506",
+   "competition": "Serie A",
+   "competitionCode": "SA",
+   "home": {
+    "name": "Venezia FC",
+    "logo": "https://crests.football-data.org/454.png"
+   },
+   "away": {
+    "name": "Sassuolo",
+    "logo": "https://crests.football-data.org/471.png"
+   },
+   "kickoff": "2026-12-07T17:30:00Z",
+   "status": "TIMED",
+   "channels": [
+    "bein_sports_1",
+    "bein_sports_2",
+    "bein_sports_3",
+    "bein_sports_4"
+   ]
+  },
+  {
+   "id": "fd_558503",
+   "competition": "Serie A",
+   "competitionCode": "SA",
+   "home": {
+    "name": "Fiorentina",
+    "logo": "https://crests.football-data.org/99.png"
+   },
+   "away": {
+    "name": "Cagliari",
+    "logo": "https://crests.football-data.org/104.png"
+   },
+   "kickoff": "2026-12-07T19:45:00Z",
+   "status": "TIMED",
+   "channels": [
+    "bein_sports_1",
+    "bein_sports_2",
+    "bein_sports_3",
+    "bein_sports_4"
+   ]
+  },
+  {
+   "id": "fd_564769",
+   "competition": "Primera Division",
+   "competitionCode": "PD",
+   "home": {
+    "name": "Sevilla FC",
+    "logo": "https://crests.football-data.org/559.png"
+   },
+   "away": {
+    "name": "Málaga",
+    "logo": "https://crests.football-data.org/84.png"
+   },
+   "kickoff": "2026-12-07T20:00:00Z",
+   "status": "TIMED",
+   "channels": [
+    "bein_sports_1",
+    "bein_sports_2",
+    "bein_sports_3",
+    "bein_sports_4"
+   ]
+  },
+  {
+   "id": "fd_567367",
+   "competition": "Primeira Liga",
+   "competitionCode": "PPL",
+   "home": {
+    "name": "Alverca",
+    "logo": "https://crests.football-data.org/7822.png"
+   },
+   "away": {
+    "name": "Moreirense",
+    "logo": "https://crests.football-data.org/583.png"
+   },
+   "kickoff": "2026-12-07T20:15:00Z",
    "status": "TIMED",
    "channels": [
     "bein_sports_1",
