@@ -1,6 +1,6 @@
 {
  "version": 1,
- "updatedAt": "2026-12-02T02:29:10Z",
+ "updatedAt": "2026-12-03T01:06:19Z",
  "source": "football-data.org",
  "channels": {
   "bein_sports_1": {
@@ -135,216 +135,6 @@
  },
  "matches": [
   {
-   "id": "fd_564855",
-   "competition": "Primera Division",
-   "competitionCode": "PD",
-   "home": {
-    "name": "Real Sociedad",
-    "logo": "https://crests.football-data.org/92.png"
-   },
-   "away": {
-    "name": "Real Madrid",
-    "logo": "https://crests.football-data.org/86.png"
-   },
-   "kickoff": "2026-12-02T18:00:00Z",
-   "status": "TIMED",
-   "channels": [
-    "bein_sports_1",
-    "bein_sports_2",
-    "bein_sports_3",
-    "bein_sports_4"
-   ]
-  },
-  {
-   "id": "fd_560663",
-   "competition": "Premier League",
-   "competitionCode": "PL",
-   "home": {
-    "name": "Liverpool",
-    "logo": "https://crests.football-data.org/64.png"
-   },
-   "away": {
-    "name": "Sunderland",
-    "logo": "https://crests.football-data.org/71.png"
-   },
-   "kickoff": "2026-12-02T19:30:00Z",
-   "status": "TIMED",
-   "channels": [
-    "bein_sports_1",
-    "bein_sports_2",
-    "bein_sports_3",
-    "bein_sports_4"
-   ]
-  },
-  {
-   "id": "fd_560664",
-   "competition": "Premier League",
-   "competitionCode": "PL",
-   "home": {
-    "name": "Hull City",
-    "logo": "https://crests.football-data.org/322.png"
-   },
-   "away": {
-    "name": "Nottingham",
-    "logo": "https://crests.football-data.org/351.png"
-   },
-   "kickoff": "2026-12-02T19:30:00Z",
-   "status": "TIMED",
-   "channels": [
-    "bein_sports_1",
-    "bein_sports_2",
-    "bein_sports_3",
-    "bein_sports_4"
-   ]
-  },
-  {
-   "id": "fd_560665",
-   "competition": "Premier League",
-   "competitionCode": "PL",
-   "home": {
-    "name": "Chelsea",
-    "logo": "https://crests.football-data.org/61.png"
-   },
-   "away": {
-    "name": "Crystal Palace",
-    "logo": "https://crests.football-data.org/354.png"
-   },
-   "kickoff": "2026-12-02T19:30:00Z",
-   "status": "TIMED",
-   "channels": [
-    "bein_sports_1",
-    "bein_sports_2",
-    "bein_sports_3",
-    "bein_sports_4"
-   ]
-  },
-  {
-   "id": "fd_560669",
-   "competition": "Premier League",
-   "competitionCode": "PL",
-   "home": {
-    "name": "Man City",
-    "logo": "https://crests.football-data.org/65.png"
-   },
-   "away": {
-    "name": "Leeds United",
-    "logo": "https://crests.football-data.org/341.png"
-   },
-   "kickoff": "2026-12-02T19:30:00Z",
-   "status": "TIMED",
-   "channels": [
-    "bein_sports_1",
-    "bein_sports_2",
-    "bein_sports_3",
-    "bein_sports_4"
-   ]
-  },
-  {
-   "id": "fd_560666",
-   "competition": "Premier League",
-   "competitionCode": "PL",
-   "home": {
-    "name": "Aston Villa",
-    "logo": "https://crests.football-data.org/58.png"
-   },
-   "away": {
-    "name": "Everton",
-    "logo": "https://crests.football-data.org/62.png"
-   },
-   "kickoff": "2026-12-02T20:15:00Z",
-   "status": "TIMED",
-   "channels": [
-    "bein_sports_1",
-    "bein_sports_2",
-    "bein_sports_3",
-    "bein_sports_4"
-   ]
-  },
-  {
-   "id": "fd_560667",
-   "competition": "Premier League",
-   "competitionCode": "PL",
-   "home": {
-    "name": "Brentford",
-    "logo": "https://crests.football-data.org/402.png"
-   },
-   "away": {
-    "name": "Arsenal",
-    "logo": "https://crests.football-data.org/57.png"
-   },
-   "kickoff": "2026-12-02T20:15:00Z",
-   "status": "TIMED",
-   "channels": [
-    "bein_sports_1",
-    "bein_sports_2",
-    "bein_sports_3",
-    "bein_sports_4"
-   ]
-  },
-  {
-   "id": "fd_560670",
-   "competition": "Premier League",
-   "competitionCode": "PL",
-   "home": {
-    "name": "Newcastle",
-    "logo": "https://crests.football-data.org/67.png"
-   },
-   "away": {
-    "name": "Man United",
-    "logo": "https://crests.football-data.org/66.png"
-   },
-   "kickoff": "2026-12-02T20:15:00Z",
-   "status": "TIMED",
-   "channels": [
-    "bein_sports_1",
-    "bein_sports_2",
-    "bein_sports_3",
-    "bein_sports_4"
-   ]
-  },
-  {
-   "id": "fd_560671",
-   "competition": "Premier League",
-   "competitionCode": "PL",
-   "home": {
-    "name": "Bournemouth",
-    "logo": "https://crests.football-data.org/bournemouth.png"
-   },
-   "away": {
-    "name": "Brighton Hove",
-    "logo": "https://crests.football-data.org/397.png"
-   },
-   "kickoff": "2026-12-02T20:15:00Z",
-   "status": "TIMED",
-   "channels": [
-    "bein_sports_1",
-    "bein_sports_2",
-    "bein_sports_3",
-    "bein_sports_4"
-   ]
-  },
-  {
-   "id": "fd_564857",
-   "competition": "Primera Division",
-   "competitionCode": "PD",
-   "home": {
-    "name": "Barça",
-    "logo": "https://crests.football-data.org/81.png"
-   },
-   "away": {
-    "name": "Atleti",
-    "logo": "https://crests.football-data.org/78.png"
-   },
-   "kickoff": "2026-12-02T20:30:00Z",
-   "status": "TIMED",
-   "channels": [
-    "bein_sports_1",
-    "bein_sports_2",
-    "bein_sports_3",
-    "bein_sports_4"
-   ]
-  },
-  {
    "id": "fd_555110",
    "competition": "Campeonato Brasileiro Série A",
    "competitionCode": "BSA",
@@ -357,7 +147,7 @@
     "logo": "https://crests.football-data.org/1776.png"
    },
    "kickoff": "2026-12-03T00:30:00Z",
-   "status": "TIMED",
+   "status": "IN_PLAY",
    "channels": []
   },
   {
@@ -373,7 +163,7 @@
     "logo": "https://crests.football-data.org/1766.png"
    },
    "kickoff": "2026-12-03T00:30:00Z",
-   "status": "TIMED",
+   "status": "IN_PLAY",
    "channels": []
   },
   {
@@ -389,7 +179,7 @@
     "logo": "https://crests.football-data.org/1765.png"
    },
    "kickoff": "2026-12-03T00:30:00Z",
-   "status": "TIMED",
+   "status": "IN_PLAY",
    "channels": []
   },
   {
@@ -405,7 +195,7 @@
     "logo": "https://crests.football-data.org/6684.png"
    },
    "kickoff": "2026-12-03T00:30:00Z",
-   "status": "TIMED",
+   "status": "IN_PLAY",
    "channels": []
   },
   {
@@ -421,7 +211,7 @@
     "logo": "https://crests.football-data.org/1772_large.png"
    },
    "kickoff": "2026-12-03T00:30:00Z",
-   "status": "TIMED",
+   "status": "IN_PLAY",
    "channels": []
   },
   {
@@ -437,7 +227,7 @@
     "logo": "https://crests.football-data.org/4364.png"
    },
    "kickoff": "2026-12-03T00:30:00Z",
-   "status": "TIMED",
+   "status": "IN_PLAY",
    "channels": []
   },
   {
@@ -453,7 +243,7 @@
     "logo": "https://crests.football-data.org/4241.png"
    },
    "kickoff": "2026-12-03T00:30:00Z",
-   "status": "TIMED",
+   "status": "IN_PLAY",
    "channels": []
   },
   {
@@ -469,7 +259,7 @@
     "logo": "https://crests.football-data.org/1779.png"
    },
    "kickoff": "2026-12-03T00:30:00Z",
-   "status": "TIMED",
+   "status": "IN_PLAY",
    "channels": []
   },
   {
@@ -485,7 +275,7 @@
     "logo": "https://crests.football-data.org/1770.png"
    },
    "kickoff": "2026-12-03T00:30:00Z",
-   "status": "TIMED",
+   "status": "IN_PLAY",
    "channels": []
   },
   {
@@ -501,7 +291,7 @@
     "logo": "https://crests.football-data.org/1782.png"
    },
    "kickoff": "2026-12-03T00:30:00Z",
-   "status": "TIMED",
+   "status": "IN_PLAY",
    "channels": []
   },
   {
@@ -2600,6 +2390,399 @@
     "logo": "https://crests.football-data.org/610.png"
    },
    "kickoff": "2026-12-08T20:00:00Z",
+   "status": "TIMED",
+   "channels": [
+    "bein_sports_1",
+    "bein_sports_2",
+    "bein_sports_3",
+    "bein_sports_4",
+    "bein_sports_5",
+    "bein_sports_6",
+    "bein_sports_7",
+    "bein_sports_8",
+    "bein_sports_9",
+    "bein_sports_max_1",
+    "bein_sports_max_2",
+    "bein_sports_max_3",
+    "bein_sports_max_4",
+    "bein_sports_max_5",
+    "bein_sports_max_6"
+   ]
+  },
+  {
+   "id": "fd_575422",
+   "competition": "UEFA Champions League",
+   "competitionCode": "CL",
+   "home": {
+    "name": "Real Betis",
+    "logo": "https://crests.football-data.org/90.png"
+   },
+   "away": {
+    "name": "Como 1907",
+    "logo": "https://crests.football-data.org/7397.png"
+   },
+   "kickoff": "2026-12-09T17:45:00Z",
+   "status": "TIMED",
+   "channels": [
+    "bein_sports_1",
+    "bein_sports_2",
+    "bein_sports_3",
+    "bein_sports_4",
+    "bein_sports_5",
+    "bein_sports_6",
+    "bein_sports_7",
+    "bein_sports_8",
+    "bein_sports_9",
+    "bein_sports_max_1",
+    "bein_sports_max_2",
+    "bein_sports_max_3",
+    "bein_sports_max_4",
+    "bein_sports_max_5",
+    "bein_sports_max_6"
+   ]
+  },
+  {
+   "id": "fd_575423",
+   "competition": "UEFA Champions League",
+   "competitionCode": "CL",
+   "home": {
+    "name": "Sl. Bratislava",
+    "logo": "https://crests.football-data.org/7509.png"
+   },
+   "away": {
+    "name": "Shaktar",
+    "logo": "https://crests.football-data.org/1887.png"
+   },
+   "kickoff": "2026-12-09T17:45:00Z",
+   "status": "TIMED",
+   "channels": [
+    "bein_sports_1",
+    "bein_sports_2",
+    "bein_sports_3",
+    "bein_sports_4",
+    "bein_sports_5",
+    "bein_sports_6",
+    "bein_sports_7",
+    "bein_sports_8",
+    "bein_sports_9",
+    "bein_sports_max_1",
+    "bein_sports_max_2",
+    "bein_sports_max_3",
+    "bein_sports_max_4",
+    "bein_sports_max_5",
+    "bein_sports_max_6"
+   ]
+  },
+  {
+   "id": "fd_564698",
+   "competition": "Primera Division",
+   "competitionCode": "PD",
+   "home": {
+    "name": "Rayo Vallecano",
+    "logo": "https://crests.football-data.org/87.png"
+   },
+   "away": {
+    "name": "Athletic",
+    "logo": "https://crests.football-data.org/77.png"
+   },
+   "kickoff": "2026-12-09T19:00:00Z",
+   "status": "TIMED",
+   "channels": [
+    "bein_sports_1",
+    "bein_sports_2",
+    "bein_sports_3",
+    "bein_sports_4"
+   ]
+  },
+  {
+   "id": "fd_561998",
+   "competition": "Championship",
+   "competitionCode": "ELC",
+   "home": {
+    "name": "Preston NE",
+    "logo": "https://crests.football-data.org/1081.png"
+   },
+   "away": {
+    "name": "Portsmouth",
+    "logo": "https://crests.football-data.org/325.png"
+   },
+   "kickoff": "2026-12-09T19:45:00Z",
+   "status": "SCHEDULED",
+   "channels": [
+    "bein_sports_1",
+    "bein_sports_2",
+    "bein_sports_3",
+    "bein_sports_4"
+   ]
+  },
+  {
+   "id": "fd_561999",
+   "competition": "Championship",
+   "competitionCode": "ELC",
+   "home": {
+    "name": "Lincoln City",
+    "logo": "https://crests.football-data.org/1126.png"
+   },
+   "away": {
+    "name": "Stoke",
+    "logo": "https://crests.football-data.org/70.png"
+   },
+   "kickoff": "2026-12-09T19:45:00Z",
+   "status": "SCHEDULED",
+   "channels": [
+    "bein_sports_1",
+    "bein_sports_2",
+    "bein_sports_3",
+    "bein_sports_4"
+   ]
+  },
+  {
+   "id": "fd_562000",
+   "competition": "Championship",
+   "competitionCode": "ELC",
+   "home": {
+    "name": "Derby County",
+    "logo": "https://crests.football-data.org/342.png"
+   },
+   "away": {
+    "name": "Bristol City",
+    "logo": "https://crests.football-data.org/387.png"
+   },
+   "kickoff": "2026-12-09T19:45:00Z",
+   "status": "SCHEDULED",
+   "channels": [
+    "bein_sports_1",
+    "bein_sports_2",
+    "bein_sports_3",
+    "bein_sports_4"
+   ]
+  },
+  {
+   "id": "fd_561997",
+   "competition": "Championship",
+   "competitionCode": "ELC",
+   "home": {
+    "name": "Southampton",
+    "logo": "https://crests.football-data.org/340.png"
+   },
+   "away": {
+    "name": "Burnley",
+    "logo": "https://crests.football-data.org/328.png"
+   },
+   "kickoff": "2026-12-09T20:00:00Z",
+   "status": "SCHEDULED",
+   "channels": [
+    "bein_sports_1",
+    "bein_sports_2",
+    "bein_sports_3",
+    "bein_sports_4"
+   ]
+  },
+  {
+   "id": "fd_575280",
+   "competition": "UEFA Champions League",
+   "competitionCode": "CL",
+   "home": {
+    "name": "Arsenal",
+    "logo": "https://crests.football-data.org/57.png"
+   },
+   "away": {
+    "name": "Real Madrid",
+    "logo": "https://crests.football-data.org/86.png"
+   },
+   "kickoff": "2026-12-09T20:00:00Z",
+   "status": "TIMED",
+   "channels": [
+    "bein_sports_1",
+    "bein_sports_2",
+    "bein_sports_3",
+    "bein_sports_4",
+    "bein_sports_5",
+    "bein_sports_6",
+    "bein_sports_7",
+    "bein_sports_8",
+    "bein_sports_9",
+    "bein_sports_max_1",
+    "bein_sports_max_2",
+    "bein_sports_max_3",
+    "bein_sports_max_4",
+    "bein_sports_max_5",
+    "bein_sports_max_6"
+   ]
+  },
+  {
+   "id": "fd_575286",
+   "competition": "UEFA Champions League",
+   "competitionCode": "CL",
+   "home": {
+    "name": "Dortmund",
+    "logo": "https://crests.football-data.org/4.png"
+   },
+   "away": {
+    "name": "Inter",
+    "logo": "https://crests.football-data.org/108.png"
+   },
+   "kickoff": "2026-12-09T20:00:00Z",
+   "status": "TIMED",
+   "channels": [
+    "bein_sports_1",
+    "bein_sports_2",
+    "bein_sports_3",
+    "bein_sports_4",
+    "bein_sports_5",
+    "bein_sports_6",
+    "bein_sports_7",
+    "bein_sports_8",
+    "bein_sports_9",
+    "bein_sports_max_1",
+    "bein_sports_max_2",
+    "bein_sports_max_3",
+    "bein_sports_max_4",
+    "bein_sports_max_5",
+    "bein_sports_max_6"
+   ]
+  },
+  {
+   "id": "fd_575290",
+   "competition": "UEFA Champions League",
+   "competitionCode": "CL",
+   "home": {
+    "name": "PSV",
+    "logo": "https://crests.football-data.org/674.png"
+   },
+   "away": {
+    "name": "Atleti",
+    "logo": "https://crests.football-data.org/78.png"
+   },
+   "kickoff": "2026-12-09T20:00:00Z",
+   "status": "TIMED",
+   "channels": [
+    "bein_sports_1",
+    "bein_sports_2",
+    "bein_sports_3",
+    "bein_sports_4",
+    "bein_sports_5",
+    "bein_sports_6",
+    "bein_sports_7",
+    "bein_sports_8",
+    "bein_sports_9",
+    "bein_sports_max_1",
+    "bein_sports_max_2",
+    "bein_sports_max_3",
+    "bein_sports_max_4",
+    "bein_sports_max_5",
+    "bein_sports_max_6"
+   ]
+  },
+  {
+   "id": "fd_575295",
+   "competition": "UEFA Champions League",
+   "competitionCode": "CL",
+   "home": {
+    "name": "Liverpool",
+    "logo": "https://crests.football-data.org/64.png"
+   },
+   "away": {
+    "name": "Porto",
+    "logo": "https://crests.football-data.org/503.png"
+   },
+   "kickoff": "2026-12-09T20:00:00Z",
+   "status": "TIMED",
+   "channels": [
+    "bein_sports_1",
+    "bein_sports_2",
+    "bein_sports_3",
+    "bein_sports_4",
+    "bein_sports_5",
+    "bein_sports_6",
+    "bein_sports_7",
+    "bein_sports_8",
+    "bein_sports_9",
+    "bein_sports_max_1",
+    "bein_sports_max_2",
+    "bein_sports_max_3",
+    "bein_sports_max_4",
+    "bein_sports_max_5",
+    "bein_sports_max_6"
+   ]
+  },
+  {
+   "id": "fd_575315",
+   "competition": "UEFA Champions League",
+   "competitionCode": "CL",
+   "home": {
+    "name": "RC Lens",
+    "logo": "https://crests.football-data.org/546.png"
+   },
+   "away": {
+    "name": "Bodø/Glimt",
+    "logo": "https://crests.football-data.org/5721.png"
+   },
+   "kickoff": "2026-12-09T20:00:00Z",
+   "status": "TIMED",
+   "channels": [
+    "bein_sports_1",
+    "bein_sports_2",
+    "bein_sports_3",
+    "bein_sports_4",
+    "bein_sports_5",
+    "bein_sports_6",
+    "bein_sports_7",
+    "bein_sports_8",
+    "bein_sports_9",
+    "bein_sports_max_1",
+    "bein_sports_max_2",
+    "bein_sports_max_3",
+    "bein_sports_max_4",
+    "bein_sports_max_5",
+    "bein_sports_max_6"
+   ]
+  },
+  {
+   "id": "fd_575317",
+   "competition": "UEFA Champions League",
+   "competitionCode": "CL",
+   "home": {
+    "name": "LASK",
+    "logo": "https://crests.football-data.org/2016.png"
+   },
+   "away": {
+    "name": "Fenerbahçe",
+    "logo": "https://crests.football-data.org/613.png"
+   },
+   "kickoff": "2026-12-09T20:00:00Z",
+   "status": "TIMED",
+   "channels": [
+    "bein_sports_1",
+    "bein_sports_2",
+    "bein_sports_3",
+    "bein_sports_4",
+    "bein_sports_5",
+    "bein_sports_6",
+    "bein_sports_7",
+    "bein_sports_8",
+    "bein_sports_9",
+    "bein_sports_max_1",
+    "bein_sports_max_2",
+    "bein_sports_max_3",
+    "bein_sports_max_4",
+    "bein_sports_max_5",
+    "bein_sports_max_6"
+   ]
+  },
+  {
+   "id": "fd_575322",
+   "competition": "UEFA Champions League",
+   "competitionCode": "CL",
+   "home": {
+    "name": "Stuttgart",
+    "logo": "https://crests.football-data.org/10.png"
+   },
+   "away": {
+    "name": "Lille",
+    "logo": "https://crests.football-data.org/521.png"
+   },
+   "kickoff": "2026-12-09T20:00:00Z",
    "status": "TIMED",
    "channels": [
     "bein_sports_1",
