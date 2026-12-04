@@ -1,6 +1,6 @@
 {
  "version": 1,
- "updatedAt": "2026-12-04T01:59:19Z",
+ "updatedAt": "2026-12-04T21:39:47Z",
  "source": "football-data.org",
  "channels": {
   "bein_sports_1": {
@@ -134,153 +134,6 @@
   }
  },
  "matches": [
-  {
-   "id": "fd_558812",
-   "competition": "Eredivisie",
-   "competitionCode": "DED",
-   "home": {
-    "name": "Telstar",
-    "logo": "https://crests.football-data.org/1912.png"
-   },
-   "away": {
-    "name": "Groningen",
-    "logo": "https://crests.football-data.org/677.png"
-   },
-   "kickoff": "2026-12-04T19:00:00Z",
-   "status": "TIMED",
-   "channels": [
-    "bein_sports_1",
-    "bein_sports_2",
-    "bein_sports_3",
-    "bein_sports_4"
-   ]
-  },
-  {
-   "id": "fd_565882",
-   "competition": "Bundesliga",
-   "competitionCode": "BL1",
-   "home": {
-    "name": "Bayern",
-    "logo": "https://crests.football-data.org/5.png"
-   },
-   "away": {
-    "name": "SC Paderborn",
-    "logo": "https://crests.football-data.org/29.png"
-   },
-   "kickoff": "2026-12-04T19:30:00Z",
-   "status": "TIMED",
-   "channels": [
-    "bein_sports_1",
-    "bein_sports_2",
-    "bein_sports_3",
-    "bein_sports_4"
-   ]
-  },
-  {
-   "id": "fd_558502",
-   "competition": "Serie A",
-   "competitionCode": "SA",
-   "home": {
-    "name": "Bologna",
-    "logo": "https://crests.football-data.org/103.png"
-   },
-   "away": {
-    "name": "Roma",
-    "logo": "https://crests.football-data.org/100.png"
-   },
-   "kickoff": "2026-12-04T19:45:00Z",
-   "status": "TIMED",
-   "channels": [
-    "bein_sports_1",
-    "bein_sports_2",
-    "bein_sports_3",
-    "bein_sports_4"
-   ]
-  },
-  {
-   "id": "fd_559609",
-   "competition": "Ligue 1",
-   "competitionCode": "FL1",
-   "home": {
-    "name": "Toulouse",
-    "logo": "https://crests.football-data.org/511.png"
-   },
-   "away": {
-    "name": "PSG",
-    "logo": "https://crests.football-data.org/524.png"
-   },
-   "kickoff": "2026-12-04T19:45:00Z",
-   "status": "TIMED",
-   "channels": [
-    "bein_sports_1",
-    "bein_sports_2",
-    "bein_sports_3",
-    "bein_sports_4"
-   ]
-  },
-  {
-   "id": "fd_561979",
-   "competition": "Championship",
-   "competitionCode": "ELC",
-   "home": {
-    "name": "Sheffield Utd",
-    "logo": "https://crests.football-data.org/356.png"
-   },
-   "away": {
-    "name": "West Ham",
-    "logo": "https://crests.football-data.org/563.png"
-   },
-   "kickoff": "2026-12-04T20:00:00Z",
-   "status": "SCHEDULED",
-   "channels": [
-    "bein_sports_1",
-    "bein_sports_2",
-    "bein_sports_3",
-    "bein_sports_4"
-   ]
-  },
-  {
-   "id": "fd_564770",
-   "competition": "Primera Division",
-   "competitionCode": "PD",
-   "home": {
-    "name": "Alavés",
-    "logo": "https://crests.football-data.org/263.png"
-   },
-   "away": {
-    "name": "Espanyol",
-    "logo": "https://crests.football-data.org/80.png"
-   },
-   "kickoff": "2026-12-04T20:00:00Z",
-   "status": "TIMED",
-   "channels": [
-    "bein_sports_1",
-    "bein_sports_2",
-    "bein_sports_3",
-    "bein_sports_4"
-   ]
-  },
-  {
-   "id": "fd_567365",
-   "competition": "Primeira Liga",
-   "competitionCode": "PPL",
-   "home": {
-    "name": "Sporting CP",
-    "logo": "https://crests.football-data.org/498.png"
-   },
-   "away": {
-    "name": "Marítimo",
-    "logo": "https://crests.football-data.org/5575.png"
-   },
-   "kickoff": "2026-12-04T20:15:00Z",
-   "status": "TIMED",
-   "channels": [
-    "bein_sports_1",
-    "bein_sports_2",
-    "bein_sports_3",
-    "bein_sports_4"
-   ]
-  },
   {
    "id": "fd_560676",
    "competition": "Premier League",
@@ -2619,6 +2472,132 @@
     "bein_sports_max_4",
     "bein_sports_max_5",
     "bein_sports_max_6"
+   ]
+  },
+  {
+   "id": "fd_565888",
+   "competition": "Bundesliga",
+   "competitionCode": "BL1",
+   "home": {
+    "name": "HSV",
+    "logo": "https://crests.football-data.org/7.png"
+   },
+   "away": {
+    "name": "Schalke",
+    "logo": "https://crests.football-data.org/6.png"
+   },
+   "kickoff": "2026-12-11T19:30:00Z",
+   "status": "TIMED",
+   "channels": [
+    "bein_sports_1",
+    "bein_sports_2",
+    "bein_sports_3",
+    "bein_sports_4"
+   ]
+  },
+  {
+   "id": "fd_558491",
+   "competition": "Serie A",
+   "competitionCode": "SA",
+   "home": {
+    "name": "Udinese",
+    "logo": "https://crests.football-data.org/115.png"
+   },
+   "away": {
+    "name": "Frosinone",
+    "logo": "https://crests.football-data.org/470.png"
+   },
+   "kickoff": "2026-12-11T19:45:00Z",
+   "status": "TIMED",
+   "channels": [
+    "bein_sports_1",
+    "bein_sports_2",
+    "bein_sports_3",
+    "bein_sports_4"
+   ]
+  },
+  {
+   "id": "fd_559602",
+   "competition": "Ligue 1",
+   "competitionCode": "FL1",
+   "home": {
+    "name": "Auxerre",
+    "logo": "https://crests.football-data.org/519.png"
+   },
+   "away": {
+    "name": "Toulouse",
+    "logo": "https://crests.football-data.org/511.png"
+   },
+   "kickoff": "2026-12-11T19:45:00Z",
+   "status": "TIMED",
+   "channels": [
+    "bein_sports_1",
+    "bein_sports_2",
+    "bein_sports_3",
+    "bein_sports_4"
+   ]
+  },
+  {
+   "id": "fd_562006",
+   "competition": "Championship",
+   "competitionCode": "ELC",
+   "home": {
+    "name": "Bolton",
+    "logo": "https://crests.football-data.org/60.png"
+   },
+   "away": {
+    "name": "Wrexham",
+    "logo": "https://crests.football-data.org/404.png"
+   },
+   "kickoff": "2026-12-11T20:00:00Z",
+   "status": "SCHEDULED",
+   "channels": [
+    "bein_sports_1",
+    "bein_sports_2",
+    "bein_sports_3",
+    "bein_sports_4"
+   ]
+  },
+  {
+   "id": "fd_564783",
+   "competition": "Primera Division",
+   "competitionCode": "PD",
+   "home": {
+    "name": "Elche",
+    "logo": "https://crests.football-data.org/285.png"
+   },
+   "away": {
+    "name": "Sevilla FC",
+    "logo": "https://crests.football-data.org/559.png"
+   },
+   "kickoff": "2026-12-11T20:00:00Z",
+   "status": "TIMED",
+   "channels": [
+    "bein_sports_1",
+    "bein_sports_2",
+    "bein_sports_3",
+    "bein_sports_4"
+   ]
+  },
+  {
+   "id": "fd_567375",
+   "competition": "Primeira Liga",
+   "competitionCode": "PPL",
+   "home": {
+    "name": "Acad. Viseu",
+    "logo": "https://crests.football-data.org/5527.png"
+   },
+   "away": {
+    "name": "Arouca",
+    "logo": "https://crests.football-data.org/712.png"
+   },
+   "kickoff": "2026-12-11T20:15:00Z",
+   "status": "TIMED",
+   "channels": [
+    "bein_sports_1",
+    "bein_sports_2",
+    "bein_sports_3",
+    "bein_sports_4"
    ]
   }
  ]
