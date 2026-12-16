@@ -1,6 +1,6 @@
 {
  "version": 1,
- "updatedAt": "2026-12-15T05:41:31Z",
+ "updatedAt": "2026-12-16T01:34:44Z",
  "source": "football-data.org",
  "channels": {
   "bein_sports_1": {
@@ -1440,6 +1440,48 @@
     "logo": "https://crests.football-data.org/503.png"
    },
    "kickoff": "2026-12-21T20:45:00Z",
+   "status": "TIMED",
+   "channels": [
+    "bein_sports_1",
+    "bein_sports_2",
+    "bein_sports_3",
+    "bein_sports_4"
+   ]
+  },
+  {
+   "id": "fd_567384",
+   "competition": "Primeira Liga",
+   "competitionCode": "PPL",
+   "home": {
+    "name": "Braga",
+    "logo": "https://crests.football-data.org/5613.png"
+   },
+   "away": {
+    "name": "Acad. Viseu",
+    "logo": "https://crests.football-data.org/5527.png"
+   },
+   "kickoff": "2026-12-22T18:45:00Z",
+   "status": "TIMED",
+   "channels": [
+    "bein_sports_1",
+    "bein_sports_2",
+    "bein_sports_3",
+    "bein_sports_4"
+   ]
+  },
+  {
+   "id": "fd_567385",
+   "competition": "Primeira Liga",
+   "competitionCode": "PPL",
+   "home": {
+    "name": "Sporting CP",
+    "logo": "https://crests.football-data.org/498.png"
+   },
+   "away": {
+    "name": "Estoril Praia",
+    "logo": "https://crests.football-data.org/582.png"
+   },
+   "kickoff": "2026-12-22T20:45:00Z",
    "status": "TIMED",
    "channels": [
     "bein_sports_1",
