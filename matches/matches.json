@@ -1,6 +1,6 @@
 {
  "version": 1,
- "updatedAt": "2026-12-18T20:12:48Z",
+ "updatedAt": "2026-12-18T23:42:27Z",
  "source": "football-data.org",
  "channels": {
   "bein_sports_1": {
@@ -41,111 +41,6 @@
   }
  },
  "matches": [
-  {
-   "id": "fd_558482",
-   "competition": "Serie A",
-   "competitionCode": "SA",
-   "home": {
-    "name": "Frosinone",
-    "logo": "https://crests.football-data.org/470.png"
-   },
-   "away": {
-    "name": "Lazio",
-    "logo": "https://crests.football-data.org/110.png"
-   },
-   "kickoff": "2026-12-18T17:30:00Z",
-   "status": "FINISHED",
-   "channels": [
-    "bein_sports_1",
-    "bein_sports_2",
-    "bein_sports_3",
-    "bein_sports_4"
-   ]
-  },
-  {
-   "id": "fd_558794",
-   "competition": "Eredivisie",
-   "competitionCode": "DED",
-   "home": {
-    "name": "Telstar",
-    "logo": "https://crests.football-data.org/1912.png"
-   },
-   "away": {
-    "name": "Willem II",
-    "logo": "https://crests.football-data.org/672.png"
-   },
-   "kickoff": "2026-12-18T19:00:00Z",
-   "status": "IN_PLAY",
-   "channels": [
-    "bein_sports_1",
-    "bein_sports_2",
-    "bein_sports_3",
-    "bein_sports_4"
-   ]
-  },
-  {
-   "id": "fd_565894",
-   "competition": "Bundesliga",
-   "competitionCode": "BL1",
-   "home": {
-    "name": "Bayern",
-    "logo": "https://crests.football-data.org/5.png"
-   },
-   "away": {
-    "name": "Bremen",
-    "logo": "https://crests.football-data.org/12.png"
-   },
-   "kickoff": "2026-12-18T19:30:00Z",
-   "status": "IN_PLAY",
-   "channels": [
-    "bein_sports_1",
-    "bein_sports_2",
-    "bein_sports_3",
-    "bein_sports_4"
-   ]
-  },
-  {
-   "id": "fd_558486",
-   "competition": "Serie A",
-   "competitionCode": "SA",
-   "home": {
-    "name": "Lecce",
-    "logo": "https://crests.football-data.org/5890.png"
-   },
-   "away": {
-    "name": "Inter",
-    "logo": "https://crests.football-data.org/108.png"
-   },
-   "kickoff": "2026-12-18T19:45:00Z",
-   "status": "IN_PLAY",
-   "channels": [
-    "bein_sports_1",
-    "bein_sports_2",
-    "bein_sports_3",
-    "bein_sports_4"
-   ]
-  },
-  {
-   "id": "fd_562021",
-   "competition": "Championship",
-   "competitionCode": "ELC",
-   "home": {
-    "name": "West Brom",
-    "logo": "https://crests.football-data.org/74.png"
-   },
-   "away": {
-    "name": "Sheffield Utd",
-    "logo": "https://crests.football-data.org/356.png"
-   },
-   "kickoff": "2026-12-18T20:00:00Z",
-   "status": "IN_PLAY",
-   "channels": [
-    "bein_sports_1",
-    "bein_sports_2",
-    "bein_sports_3",
-    "bein_sports_4"
-   ]
-  },
   {
    "id": "fd_560695",
    "competition": "Premier League",
