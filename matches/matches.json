@@ -1,6 +1,6 @@
 {
  "version": 1,
- "updatedAt": "2026-12-27T16:38:43Z",
+ "updatedAt": "2026-12-27T21:02:28Z",
  "source": "football-data.org",
  "channels": {
   "bein_sports_1": {
@@ -41,90 +41,6 @@
   }
  },
  "matches": [
-  {
-   "id": "fd_560706",
-   "competition": "Premier League",
-   "competitionCode": "PL",
-   "home": {
-    "name": "Coventry City",
-    "logo": "https://crests.football-data.org/1076.png"
-   },
-   "away": {
-    "name": "Chelsea",
-    "logo": "https://crests.football-data.org/61.png"
-   },
-   "kickoff": "2026-12-27T14:00:00Z",
-   "status": "FINISHED",
-   "channels": [
-    "bein_sports_1",
-    "bein_sports_2",
-    "bein_sports_3",
-    "bein_sports_4"
-   ]
-  },
-  {
-   "id": "fd_567395",
-   "competition": "Primeira Liga",
-   "competitionCode": "PPL",
-   "home": {
-    "name": "Santa Clara",
-    "logo": "https://crests.football-data.org/5530.png"
-   },
-   "away": {
-    "name": "Amadora",
-    "logo": "https://crests.football-data.org/9136.png"
-   },
-   "kickoff": "2026-12-27T15:30:00Z",
-   "status": "IN_PLAY",
-   "channels": [
-    "bein_sports_1",
-    "bein_sports_2",
-    "bein_sports_3",
-    "bein_sports_4"
-   ]
-  },
-  {
-   "id": "fd_560703",
-   "competition": "Premier League",
-   "competitionCode": "PL",
-   "home": {
-    "name": "Man United",
-    "logo": "https://crests.football-data.org/66.png"
-   },
-   "away": {
-    "name": "Nottingham",
-    "logo": "https://crests.football-data.org/351.png"
-   },
-   "kickoff": "2026-12-27T16:30:00Z",
-   "status": "IN_PLAY",
-   "channels": [
-    "bein_sports_1",
-    "bein_sports_2",
-    "bein_sports_3",
-    "bein_sports_4"
-   ]
-  },
-  {
-   "id": "fd_560704",
-   "competition": "Premier League",
-   "competitionCode": "PL",
-   "home": {
-    "name": "Crystal Palace",
-    "logo": "https://crests.football-data.org/354.png"
-   },
-   "away": {
-    "name": "Arsenal",
-    "logo": "https://crests.football-data.org/57.png"
-   },
-   "kickoff": "2026-12-27T19:00:00Z",
-   "status": "TIMED",
-   "channels": [
-    "bein_sports_1",
-    "bein_sports_2",
-    "bein_sports_3",
-    "bein_sports_4"
-   ]
-  },
   {
    "id": "fd_567399",
    "competition": "Primeira Liga",
@@ -1440,6 +1356,384 @@
     "logo": "https://crests.football-data.org/5530.png"
    },
    "kickoff": "2027-01-02T20:30:00Z",
+   "status": "TIMED",
+   "channels": [
+    "bein_sports_1",
+    "bein_sports_2",
+    "bein_sports_3",
+    "bein_sports_4"
+   ]
+  },
+  {
+   "id": "fd_558476",
+   "competition": "Serie A",
+   "competitionCode": "SA",
+   "home": {
+    "name": "Inter",
+    "logo": "https://crests.football-data.org/108.png"
+   },
+   "away": {
+    "name": "Sassuolo",
+    "logo": "https://crests.football-data.org/471.png"
+   },
+   "kickoff": "2027-01-03T11:30:00Z",
+   "status": "TIMED",
+   "channels": [
+    "bein_sports_1",
+    "bein_sports_2",
+    "bein_sports_3",
+    "bein_sports_4"
+   ]
+  },
+  {
+   "id": "fd_564806",
+   "competition": "Primera Division",
+   "competitionCode": "PD",
+   "home": {
+    "name": "Villarreal",
+    "logo": "https://crests.football-data.org/94.png"
+   },
+   "away": {
+    "name": "Sevilla FC",
+    "logo": "https://crests.football-data.org/559.png"
+   },
+   "kickoff": "2027-01-03T13:00:00Z",
+   "status": "TIMED",
+   "channels": [
+    "bein_sports_1",
+    "bein_sports_2",
+    "bein_sports_3",
+    "bein_sports_4"
+   ]
+  },
+  {
+   "id": "fd_558469",
+   "competition": "Serie A",
+   "competitionCode": "SA",
+   "home": {
+    "name": "Udinese",
+    "logo": "https://crests.football-data.org/115.png"
+   },
+   "away": {
+    "name": "Atalanta",
+    "logo": "https://crests.football-data.org/102.png"
+   },
+   "kickoff": "2027-01-03T14:00:00Z",
+   "status": "TIMED",
+   "channels": [
+    "bein_sports_1",
+    "bein_sports_2",
+    "bein_sports_3",
+    "bein_sports_4"
+   ]
+  },
+  {
+   "id": "fd_558470",
+   "competition": "Serie A",
+   "competitionCode": "SA",
+   "home": {
+    "name": "Como 1907",
+    "logo": "https://crests.football-data.org/7397.png"
+   },
+   "away": {
+    "name": "Lecce",
+    "logo": "https://crests.football-data.org/5890.png"
+   },
+   "kickoff": "2027-01-03T14:00:00Z",
+   "status": "TIMED",
+   "channels": [
+    "bein_sports_1",
+    "bein_sports_2",
+    "bein_sports_3",
+    "bein_sports_4"
+   ]
+  },
+  {
+   "id": "fd_559586",
+   "competition": "Ligue 1",
+   "competitionCode": "FL1",
+   "home": {
+    "name": "Le Mans",
+    "logo": "https://crests.football-data.org/535.png"
+   },
+   "away": {
+    "name": "Olympique Lyon",
+    "logo": "https://crests.football-data.org/523.png"
+   },
+   "kickoff": "2027-01-03T14:00:00Z",
+   "status": "TIMED",
+   "channels": [
+    "bein_sports_1",
+    "bein_sports_2",
+    "bein_sports_3",
+    "bein_sports_4"
+   ]
+  },
+  {
+   "id": "fd_560728",
+   "competition": "Premier League",
+   "competitionCode": "PL",
+   "home": {
+    "name": "Chelsea",
+    "logo": "https://crests.football-data.org/61.png"
+   },
+   "away": {
+    "name": "Newcastle",
+    "logo": "https://crests.football-data.org/67.png"
+   },
+   "kickoff": "2027-01-03T14:00:00Z",
+   "status": "TIMED",
+   "channels": [
+    "bein_sports_1",
+    "bein_sports_2",
+    "bein_sports_3",
+    "bein_sports_4"
+   ]
+  },
+  {
+   "id": "fd_564798",
+   "competition": "Primera Division",
+   "competitionCode": "PD",
+   "home": {
+    "name": "Real Madrid",
+    "logo": "https://crests.football-data.org/86.png"
+   },
+   "away": {
+    "name": "Getafe",
+    "logo": "https://crests.football-data.org/82.png"
+   },
+   "kickoff": "2027-01-03T15:15:00Z",
+   "status": "TIMED",
+   "channels": [
+    "bein_sports_1",
+    "bein_sports_2",
+    "bein_sports_3",
+    "bein_sports_4"
+   ]
+  },
+  {
+   "id": "fd_567396",
+   "competition": "Primeira Liga",
+   "competitionCode": "PPL",
+   "home": {
+    "name": "Moreirense",
+    "logo": "https://crests.football-data.org/583.png"
+   },
+   "away": {
+    "name": "Acad. Viseu",
+    "logo": "https://crests.football-data.org/5527.png"
+   },
+   "kickoff": "2027-01-03T15:30:00Z",
+   "status": "TIMED",
+   "channels": [
+    "bein_sports_1",
+    "bein_sports_2",
+    "bein_sports_3",
+    "bein_sports_4"
+   ]
+  },
+  {
+   "id": "fd_559591",
+   "competition": "Ligue 1",
+   "competitionCode": "FL1",
+   "home": {
+    "name": "Paris FC",
+    "logo": "https://crests.football-data.org/1045.png"
+   },
+   "away": {
+    "name": "Le Havre",
+    "logo": "https://crests.football-data.org/533.png"
+   },
+   "kickoff": "2027-01-03T16:15:00Z",
+   "status": "TIMED",
+   "channels": [
+    "bein_sports_1",
+    "bein_sports_2",
+    "bein_sports_3",
+    "bein_sports_4"
+   ]
+  },
+  {
+   "id": "fd_559593",
+   "competition": "Ligue 1",
+   "competitionCode": "FL1",
+   "home": {
+    "name": "Lille",
+    "logo": "https://crests.football-data.org/521.png"
+   },
+   "away": {
+    "name": "Strasbourg",
+    "logo": "https://crests.football-data.org/576.png"
+   },
+   "kickoff": "2027-01-03T16:15:00Z",
+   "status": "TIMED",
+   "channels": [
+    "bein_sports_1",
+    "bein_sports_2",
+    "bein_sports_3",
+    "bein_sports_4"
+   ]
+  },
+  {
+   "id": "fd_560731",
+   "competition": "Premier League",
+   "competitionCode": "PL",
+   "home": {
+    "name": "Man City",
+    "logo": "https://crests.football-data.org/65.png"
+   },
+   "away": {
+    "name": "Tottenham",
+    "logo": "https://crests.football-data.org/73.png"
+   },
+   "kickoff": "2027-01-03T16:30:00Z",
+   "status": "TIMED",
+   "channels": [
+    "bein_sports_1",
+    "bein_sports_2",
+    "bein_sports_3",
+    "bein_sports_4"
+   ]
+  },
+  {
+   "id": "fd_558472",
+   "competition": "Serie A",
+   "competitionCode": "SA",
+   "home": {
+    "name": "Parma",
+    "logo": "https://crests.football-data.org/112.png"
+   },
+   "away": {
+    "name": "Napoli",
+    "logo": "https://crests.football-data.org/113.png"
+   },
+   "kickoff": "2027-01-03T17:00:00Z",
+   "status": "TIMED",
+   "channels": [
+    "bein_sports_1",
+    "bein_sports_2",
+    "bein_sports_3",
+    "bein_sports_4"
+   ]
+  },
+  {
+   "id": "fd_564801",
+   "competition": "Primera Division",
+   "competitionCode": "PD",
+   "home": {
+    "name": "Santander",
+    "logo": "https://crests.football-data.org/5335.png"
+   },
+   "away": {
+    "name": "Athletic",
+    "logo": "https://crests.football-data.org/77.png"
+   },
+   "kickoff": "2027-01-03T17:30:00Z",
+   "status": "TIMED",
+   "channels": [
+    "bein_sports_1",
+    "bein_sports_2",
+    "bein_sports_3",
+    "bein_sports_4"
+   ]
+  },
+  {
+   "id": "fd_564802",
+   "competition": "Primera Division",
+   "competitionCode": "PD",
+   "home": {
+    "name": "Málaga",
+    "logo": "https://crests.football-data.org/84.png"
+   },
+   "away": {
+    "name": "Elche",
+    "logo": "https://crests.football-data.org/285.png"
+   },
+   "kickoff": "2027-01-03T17:30:00Z",
+   "status": "TIMED",
+   "channels": [
+    "bein_sports_1",
+    "bein_sports_2",
+    "bein_sports_3",
+    "bein_sports_4"
+   ]
+  },
+  {
+   "id": "fd_558477",
+   "competition": "Serie A",
+   "competitionCode": "SA",
+   "home": {
+    "name": "Bologna",
+    "logo": "https://crests.football-data.org/103.png"
+   },
+   "away": {
+    "name": "Juventus",
+    "logo": "https://crests.football-data.org/109.png"
+   },
+   "kickoff": "2027-01-03T19:45:00Z",
+   "status": "TIMED",
+   "channels": [
+    "bein_sports_1",
+    "bein_sports_2",
+    "bein_sports_3",
+    "bein_sports_4"
+   ]
+  },
+  {
+   "id": "fd_559585",
+   "competition": "Ligue 1",
+   "competitionCode": "FL1",
+   "home": {
+    "name": "RC Lens",
+    "logo": "https://crests.football-data.org/546.png"
+   },
+   "away": {
+    "name": "PSG",
+    "logo": "https://crests.football-data.org/524.png"
+   },
+   "kickoff": "2027-01-03T19:45:00Z",
+   "status": "TIMED",
+   "channels": [
+    "bein_sports_1",
+    "bein_sports_2",
+    "bein_sports_3",
+    "bein_sports_4"
+   ]
+  },
+  {
+   "id": "fd_564804",
+   "competition": "Primera Division",
+   "competitionCode": "PD",
+   "home": {
+    "name": "Celta",
+    "logo": "https://crests.football-data.org/558.png"
+   },
+   "away": {
+    "name": "Deportivo",
+    "logo": "https://crests.football-data.org/560.png"
+   },
+   "kickoff": "2027-01-03T20:00:00Z",
+   "status": "TIMED",
+   "channels": [
+    "bein_sports_1",
+    "bein_sports_2",
+    "bein_sports_3",
+    "bein_sports_4"
+   ]
+  },
+  {
+   "id": "fd_567392",
+   "competition": "Primeira Liga",
+   "competitionCode": "PPL",
+   "home": {
+    "name": "Vitória SC",
+    "logo": "https://crests.football-data.org/5543.png"
+   },
+   "away": {
+    "name": "Rio Ave",
+    "logo": "https://crests.football-data.org/496.png"
+   },
+   "kickoff": "2027-01-03T20:30:00Z",
    "status": "TIMED",
    "channels": [
     "bein_sports_1",
